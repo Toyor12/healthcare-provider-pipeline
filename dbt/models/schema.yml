@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: stg_providers
+    description: "Staged provider data from CMS NPI Registry"
+    columns:
+      - name: npi
+        description: "National Provider Identifier"
+        tests:
+          - unique
+          - not_null
+      - name: specialty
+        description: "Provider specialty label"
+        tests:
+          - not_null
+      - name: practice_state
+        description: "State where provider practices"
+        tests:
+          - not_null
+
+  - name: mart_providers_by_specialty
+    description: "Provider counts and activity rates by specialty and state"
+    columns:
+      - name: total_providers
+        description: "Total provider count"
+        tests:
+          - not_null
+
+  - name: mart_provider_credentials
+    description: "Credential distribution by specialty"
+    columns:
+      - name: provider_count
+        description: "Number of providers with this credential"
+        tests:
+          - not_null

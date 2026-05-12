@@ -1,0 +1,7 @@
+healthcare_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DBT_DB_PATH', 'healthcare.duckdb') }}"
+      schema: analytics

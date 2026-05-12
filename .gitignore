@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+data/
+*.duckdb
+.dbt/
+target/
+dbt_packages/
+logs/
+.DS_Store
+.venv/
